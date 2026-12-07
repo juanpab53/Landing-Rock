@@ -25,7 +25,7 @@ Sitio web de una banda ficticia de rock alternativo originaria de Bogotá. La p�
 ## Estructura del proyecto
 
 ```text
-mi-banda/
+Landing-Rock/
 ├── assets/
 │   ├── background.png
 │   ├── concert.png
