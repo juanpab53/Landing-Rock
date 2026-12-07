@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voltaje Sur | Fechas en Vivo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav aria-label="Navegación principal" class="menu">
+            <a href="#inicio" class="brand">Voltaje Sur</a>
+
+            <!-- Deskpot navigation -->
+            <div class="deskpot-menu">
+                <ul>
+                    <li><a href="#eventos">Fechas</a></li>
+                    <li><a href="#banda">La Banda</a></li>
+                    <li><a href="#multimedia">Galería</a></li>
+                    <li><a href="#instrumentos">Instrumentos</a></li>
+                </ul>
+            </div>
+
+            <!-- Mobile navigation -->
+            <details class="mobile-menu">
+                <summary class="mobile-menu-toggle">
+                    ☰
+                </summary>
+                <div>
+                    <ul>
+                        <li><a href="#eventos">Fechas</a></li>
+                        <li><a href="#banda">La Banda</a></li>
+                        <li><a href="#multimedia">Galería</a></li>
+                        <li><a href="#instrumentos">Instrumentos</a></li>
+                    </ul>
+                </div>
+            </details>
+        </nav>
+    </header>
+    <main>
+        <section id="inicio" class="hero" aria-labelledby="titulo-inicio">
+            <div class="hero-content">
+                <h1 id="titulo-inicio">Voltaje Sur</h1>
+                <p>Rock alternativo desde Bogotá.</p>
+                <a href="#eventos" class="btn">Ver próximas fechas</a>
+            </div>
+        </section>
+        <section id="eventos" aria-labelledby="titulo-eventos">
+            <h2 id="titulo-eventos">Próximos Eventos</h2>
+            <div class="event-grid">
+                <article class="event-card">
+                    <time datetime="2027-01-16">16 de enero de 2027</time>
+                    <h3>Sala Distorsión</h3>
+                    <p>Bogotá - 20:00</p>
+                </article>
+            </div>
+        </section>
+        <section id="banda" aria-labelledby="titulo-banda">
+            <h2 id="titulo-banda">La Banda</h2>
+            <p>Nacida en los ensayaderos subterráneos de Chapinero a finales de la década pasada, Voltaje Sur fusiona
+                guitarras distorsionadas y bajos crudos con atmósferas melancólicas que retratan el caos y la lluvia de
+                Bogotá.</p>
+            <h3>Influencias</h3>
+            <ul class="tags">
+                <li>Interpol</li>
+                <li>Soda Stereo</li>
+                <li>Aterciopelados</li>
+            </ul>
+        </section>
+        <section id="multimedia" aria-labelledby="titulo-multimedia">
+            <h2 id="titulo-multimedia">Galería</h2>
+            <figure>
+                <img src="assets/concert.png" alt="Voltaje Sur tocando en vivo">
+                <figcaption>Presentación en vivo en Bogotá.</figcaption>
+            </figure>
+        </section>
+        <section id="instrumentos" aria-labelledby="titulo-intrumentos">
+            <h2 id="titulo-intrumentos">Nuestro Equipo</h2>
+            <div class="instruments-grid">
+                <article class="instrument-card">
+                    <img src="assets/electric-guitar.png" alt="Ilustración de una guitarra eléctrica">
+                    <h3>Guitarra eléctrica</h3>
+                    <p>Distorsiones intensas y capas de reverberación para crear atmósferas melancólicas.</p>
+                </article>
+                <article class="instrument-card">
+                    <img src="assets/electric-bass.png" alt="Ilustración de un bajo eléctrico">
+                    <h3>Bajo eléctrico</h3>
+                    <p>Líneas graves y crudas que le dan peso y cuerpo a cada canción.</p>
+                </article>
+                <article class="instrument-card">
+                    <img src="assets/drum-set.png" alt="Ilustración de una batería">
+                    <h3>Batería</h3>
+                    <p>Golpes contundentes y ritmos dinámicos que sostienen la energía en vivo.</p>
+                </article>
+                <article class="instrument-card">
+                    <img src="assets/microphone.png" alt="Ilustración de un micrófono clásico">
+                    <h3>Voz</h3>
+                    <p>Letras directas e introspectivas que retratan el caos y la lluvia de la ciudad.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <p><strong>Voltaje Sur</strong> - Rock alternativo desde Bogotá.</p>
+                <p><small>&copy; 2026 Voltaje Sur. Todos los derechos reservados.</small></p>
+            </div>
+            <nav aria-label="Redes Sociales" class="footer-social-links">
+                <ul>
+                    <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://spotify.com" target="_blank" rel="noopener noreferrer">Spotify</a></li>
+                    <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                </ul>
+            </nav>
+            <a href="#inicio" class="back-to-top">Volver Arriba</a>
+        </div>
+    </footer>
+</body>
+
+</html>
